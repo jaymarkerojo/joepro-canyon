@@ -1,0 +1,62 @@
+@extends('layouts.app')
+
+@section('content')
+@if(auth()->user()->isOperator())
+    <section class="relative overflow-hidden bg-emerald-950 py-14 text-white">
+        <div class="hero-grid absolute inset-0"></div><div class="absolute -right-20 -top-32 h-96 w-96 rounded-full bg-emerald-400/15 blur-3xl"></div>
+        <div class="relative mx-auto flex max-w-7xl flex-wrap items-end justify-between gap-6 px-4" data-reveal>
+            <div><p class="section-kicker !text-emerald-300">Operator workspace</p><h1 class="mt-3 text-4xl font-black tracking-tight sm:text-5xl">Good day, {{ Str::before(auth()->user()->full_name, ' ') }}.</h1><p class="mt-3 text-emerald-50/65">Here’s what is happening across your tours today.</p></div>
+            <div class="flex flex-wrap gap-3"><a class="btn border border-white/15 bg-white/10 text-white hover:bg-white/20" href="{{ route('operator.packages.create') }}">+ New package</a><a class="btn btn-primary" href="{{ route('operator.bookings.index', ['status' => 'pending']) }}">Review pending</a></div>
+        </div>
+    </section>
+
+    <div class="mx-auto max-w-7xl px-4 py-10">
+        @php($statMeta = [
+            'packages' => ['Packages', 'Active tour listings', 'emerald'],
+            'bookings' => ['Bookings', 'All reservations', 'blue'],
+            'pending' => ['Needs action', 'Awaiting your review', 'amber'],
+            'revenue' => ['Verified revenue', 'Successfully paid', 'violet'],
+        ])
+        <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            @foreach($stats as $key => $value)
+                <article class="card relative overflow-hidden" data-reveal data-reveal-delay="{{ $loop->index * 70 }}">
+                    <div class="absolute -right-5 -top-5 h-20 w-20 rounded-full bg-emerald-50"></div>
+                    <p class="relative text-sm font-semibold text-slate-500">{{ $statMeta[$key][0] }}</p><p class="relative mt-3 text-3xl font-black tracking-tight text-emerald-950">{{ $key === 'revenue' ? '₱'.number_format($value, 2) : number_format($value) }}</p><p class="relative mt-2 text-xs text-slate-400">{{ $statMeta[$key][1] }}</p>
+                </article>
+            @endforeach
+        </div>
+
+        <div class="mt-8 grid gap-7 xl:grid-cols-[1.45fr_.75fr]">
+            <section class="overflow-hidden rounded-3xl bg-white shadow-xl shadow-emerald-950/[.06] ring-1 ring-slate-200/80" data-reveal>
+                <div class="flex items-center justify-between border-b border-slate-100 px-6 py-5"><div><h2 class="text-xl font-black text-emerald-950">Recent bookings</h2><p class="mt-1 text-sm text-slate-500">Newest reservations across your packages</p></div><a class="text-sm font-bold text-emerald-700" href="{{ route('operator.bookings.index') }}">View all →</a></div>
+                <div class="overflow-x-auto"><table class="min-w-full text-left text-sm"><thead class="bg-slate-50/80 text-xs uppercase tracking-wider text-slate-400"><tr><th class="px-6 py-3">Guest</th><th class="px-4 py-3">Package</th><th class="px-4 py-3">Tour date</th><th class="px-4 py-3">Status</th><th class="px-4 py-3"></th></tr></thead><tbody class="divide-y divide-slate-100">@forelse($recentBookings as $booking)<tr class="transition hover:bg-emerald-50/40"><td class="px-6 py-4"><p class="font-bold text-slate-800">{{ $booking->tourist->full_name }}</p><p class="mt-0.5 text-xs text-slate-400">{{ $booking->booking_ref }}</p></td><td class="px-4 py-4">{{ $booking->package->title }}</td><td class="whitespace-nowrap px-4 py-4">{{ $booking->booking_date->format('M d, Y') }}</td><td class="px-4 py-4"><span class="rounded-full px-2.5 py-1 text-xs font-bold capitalize {{ $booking->status === 'pending' ? 'bg-amber-100 text-amber-800' : ($booking->status === 'approved' ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-600') }}">{{ $booking->status }}</span></td><td class="px-4 py-4"><a class="font-bold text-emerald-700" href="{{ route('operator.bookings.show', $booking) }}">Open</a></td></tr>@empty<tr><td class="px-6 py-10 text-center text-slate-500" colspan="5">No bookings yet.</td></tr>@endforelse</tbody></table></div>
+            </section>
+
+            <div class="space-y-7">
+                <section class="card" data-reveal data-reveal-delay="100"><div class="flex items-center justify-between"><h2 class="text-lg font-black text-emerald-950">Quick actions</h2><span class="text-emerald-600">⌁</span></div><div class="mt-5 grid gap-3"><a class="group flex items-center justify-between rounded-2xl bg-emerald-50 p-4 transition hover:bg-emerald-100" href="{{ route('operator.packages.index') }}"><span><b class="block text-emerald-950">Manage packages</b><small class="text-emerald-800/60">Pricing, photos and schedules</small></span><span class="transition group-hover:translate-x-1">→</span></a><a class="group flex items-center justify-between rounded-2xl bg-amber-50 p-4 transition hover:bg-amber-100" href="{{ route('operator.bookings.index', ['status' => 'pending']) }}"><span><b class="block text-amber-950">Pending payments</b><small class="text-amber-800/60">Awaiting tourist payment</small></span><span class="transition group-hover:translate-x-1">→</span></a><a class="group flex items-center justify-between rounded-2xl bg-slate-50 p-4 transition hover:bg-slate-100" href="{{ route('reviews.index') }}"><span><b class="block text-slate-900">Read and reply to reviews</b><small class="text-slate-500">Tourist feedback for your packages</small></span><span class="transition group-hover:translate-x-1">→</span></a></div></section>
+                <section class="card" data-reveal data-reveal-delay="150"><div class="flex items-center justify-between"><h2 class="text-lg font-black text-emerald-950">Latest payments</h2><a class="text-xs font-bold text-emerald-700" href="{{ route('operator.reports') }}">Report</a></div><div class="mt-4 space-y-4">@forelse($recentPayments as $payment)<div class="flex items-center justify-between gap-3"><div class="min-w-0"><p class="truncate text-sm font-bold">{{ $payment->booking->tourist->full_name }}</p><p class="text-xs capitalize text-slate-400">{{ str_replace('_', ' ', $payment->method) }} · {{ $payment->status }}</p></div><span class="whitespace-nowrap text-sm font-black">₱{{ number_format($payment->amount, 2) }}</span></div>@empty<p class="py-4 text-sm text-slate-500">No payments yet.</p>@endforelse</div></section>
+            </div>
+        </div>
+    </div>
+@else
+    @php($nextTrip = $recentBookings->whereIn('status', ['pending', 'approved'])->sortBy('booking_date')->first())
+    <section class="relative overflow-hidden bg-emerald-950 text-white">
+        <div class="hero-grid absolute inset-0"></div><div class="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-teal-400/20 blur-3xl"></div>
+        <div class="relative mx-auto grid max-w-7xl gap-8 px-4 py-12 lg:grid-cols-[1.2fr_.8fr] lg:items-center lg:py-16">
+            <div data-reveal><p class="section-kicker !text-emerald-300">Your adventure hub</p><h1 class="mt-3 text-4xl font-black tracking-tight sm:text-5xl">Ready for your next <span class="text-emerald-300">wild story</span>, {{ Str::before(auth()->user()->full_name, ' ') }}?</h1><p class="mt-4 max-w-xl text-emerald-50/70">Discover canyons, manage your reservations and keep every trip detail in one place.</p><div class="mt-7 flex flex-wrap gap-3"><a class="btn btn-primary" href="{{ route('packages.index') }}">Explore adventures <span>→</span></a><a class="btn border border-white/15 bg-white/10 text-white hover:bg-white/20" href="{{ route('bookings.index') }}">My bookings</a></div></div>
+            <div class="glass-panel rounded-3xl p-6" data-reveal data-reveal-delay="100">
+                <div class="flex items-center justify-between"><p class="text-xs font-black uppercase tracking-[.2em] text-emerald-300">Next adventure</p><span class="rounded-full bg-white/10 px-3 py-1 text-xs">{{ $nextTrip ? ucfirst($nextTrip->status) : 'Start planning' }}</span></div>
+                @if($nextTrip)<h2 class="mt-5 text-2xl font-black">{{ $nextTrip->package->title }}</h2><p class="mt-2 text-sm text-emerald-50/65">{{ $nextTrip->package->location }}</p><div class="mt-6 grid grid-cols-2 gap-3"><div class="rounded-2xl bg-white/10 p-4"><span class="text-xs text-emerald-100/60">Tour date</span><b class="mt-1 block">{{ $nextTrip->booking_date->format('M d, Y') }}</b></div><div class="rounded-2xl bg-white/10 p-4"><span class="text-xs text-emerald-100/60">Guests</span><b class="mt-1 block">{{ $nextTrip->num_guests }} {{ Str::plural('person', $nextTrip->num_guests) }}</b></div></div><a class="mt-5 inline-flex text-sm font-bold text-emerald-300" href="{{ route('bookings.show', $nextTrip) }}">View trip details →</a>@else<div class="py-7"><h2 class="text-2xl font-black">No trip booked yet</h2><p class="mt-2 text-sm leading-6 text-emerald-50/65">Pick a package and reserve your preferred date in just a few steps.</p></div>@endif
+            </div>
+        </div>
+    </section>
+    <div class="mx-auto max-w-7xl px-4 py-10">
+        @php($touristMeta = ['bookings' => ['Total bookings','Your adventure history'], 'pending' => ['Awaiting confirmation','Operator review'], 'paid' => ['Total paid','Verified payments'], 'reviews' => ['Reviews shared','Your travel stories']])
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">@foreach($stats as $label => $value)<article class="card relative overflow-hidden" data-reveal data-reveal-delay="{{ $loop->index * 60 }}"><div class="absolute -right-5 -top-5 h-20 w-20 rounded-full bg-emerald-50"></div><p class="relative text-sm font-semibold text-slate-500">{{ $touristMeta[$label][0] }}</p><p class="relative mt-2 text-3xl font-black text-emerald-950">{{ $label === 'paid' ? '₱'.number_format($value, 2) : number_format($value) }}</p><p class="relative mt-2 text-xs text-slate-400">{{ $touristMeta[$label][1] }}</p></article>@endforeach</div>
+        <div class="mt-8 grid gap-7 lg:grid-cols-[1.35fr_.65fr]">
+            <section class="overflow-hidden rounded-3xl bg-white shadow-xl shadow-emerald-950/[.06] ring-1 ring-slate-200/80" data-reveal><div class="flex items-center justify-between border-b border-slate-100 px-6 py-5"><div><h2 class="text-xl font-black text-emerald-950">Recent adventures</h2><p class="mt-1 text-sm text-slate-500">Your latest bookings and trip status</p></div><a class="text-sm font-bold text-emerald-700" href="{{ route('bookings.index') }}">View all →</a></div><div class="divide-y divide-slate-100">@forelse($recentBookings as $booking)<a class="flex items-center gap-4 px-6 py-4 transition hover:bg-emerald-50/50" href="{{ route('bookings.show', $booking) }}"><div class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-emerald-100 font-black text-emerald-800">{{ $booking->booking_date->format('d') }}</div><div class="min-w-0 flex-1"><p class="truncate font-bold text-slate-800">{{ $booking->package->title }}</p><p class="mt-1 text-xs text-slate-400">{{ $booking->booking_date->format('M Y') }} · {{ $booking->num_guests }} guests · {{ $booking->booking_ref }}</p></div><span class="status-badge status-{{ $booking->status }}">{{ $booking->status }}</span><span class="hidden text-emerald-700 sm:block">→</span></a>@empty<div class="px-6 py-12 text-center"><p class="font-bold text-slate-700">Your adventure list is empty</p><a class="mt-2 inline-block text-sm font-bold text-emerald-700" href="{{ route('packages.index') }}">Find your first trip →</a></div>@endforelse</div></section>
+            <div class="space-y-5"><a href="{{ route('packages.index') }}" class="card group block bg-gradient-to-br from-amber-50 to-white" data-reveal><span class="grid h-11 w-11 place-items-center rounded-2xl bg-amber-400 text-xl">⌁</span><h2 class="mt-5 text-xl font-black text-emerald-950">Find a new adventure</h2><p class="mt-2 text-sm leading-6 text-slate-500">Explore guided experiences for every confidence level.</p><span class="mt-5 inline-block font-bold text-emerald-700 transition group-hover:translate-x-1">Browse packages →</span></a><div class="grid grid-cols-2 gap-4"><a class="card !p-4 text-center" href="{{ route('payments.index') }}"><span class="text-xl">₱</span><b class="mt-2 block text-sm">Payments</b></a><a class="card !p-4 text-center" href="{{ route('reviews.index') }}"><span class="text-xl text-amber-500">★</span><b class="mt-2 block text-sm">Reviews</b></a></div></div>
+        </div>
+    </div>
+@endif
+@endsection

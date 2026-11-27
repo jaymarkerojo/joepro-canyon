@@ -1,0 +1,7 @@
+If your fresh Laravel app does not have routes/api.php loaded, run:
+
+php artisan install:api
+
+Then replace the generated routes/api.php with the file in this package.
+
+For this Blade application, the browser UI does not require Sanctum. The API file is included for Capstone API demonstration and future mobile/client integration.

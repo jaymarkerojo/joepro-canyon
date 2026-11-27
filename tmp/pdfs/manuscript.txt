@@ -1,0 +1,552 @@
+===== PAGE 1 =====
+College of Computer Studies
+JOEPRO: A BOOKING SYSTEM
+FOR CANYONEERING
+PRESENTED BY:
+BALDEVINO, BRYLLE D.
+CAVAN, CLANNEL DEE G.
+EROJO, JAYMARK C.
+MOSQUEDA, CARTEA ANN A.
+
+===== PAGE 2 =====
+College of Computer Studies
+CHAPTER 1: INTRODUCTION
+
+===== PAGE 3 =====
+College of Computer Studies
+RATIONALE OF THE STUDY
+Canyoneering has become one of the most popular adventure tourism activities in
+Badian, Cebu, attracting both local and international tourists. Aside from providing
+recreational experiences, it contributes significantly to the local economy by
+supporting transportation services, accommodation providers, restaurants, and
+other tourism-related businesses.
+As the number of tourists continues to increase, operators are expected to manage
+bookings efficiently while ensuring safety, proper scheduling, and compliance with
+tourism regulations. These growing demands highlight the importance of having an
+organized and efficient booking process.
+
+===== PAGE 4 =====
+College of Computer Studies
+RATIONALE OF THE STUDY
+Despite the growth of tourism, many canyoneering operators still rely on manual
+booking methods, including:
+Walk-in transactions
+Phone calls
+Text messaging
+Social media platforms
+
+===== PAGE 5 =====
+College of Computer Studies
+RATIONALE OF THE STUDY
+These traditional methods often result in:
+Miscommunication
+Double bookings
+Scheduling conflicts
+Delayed confirmations
+Difficulty managing booking records
+As tourist expectations continue to evolve, these manual processes become less
+efficient and affect both customer satisfaction and operational performance.
+
+===== PAGE 6 =====
+College of Computer Studies
+RATIONALE OF THE STUDY
+To address these challenges, we propose the development of JoePro: A Booking
+System for Canyoneering, a web-based platform that aims to centralize and
+improve the booking process for both tourists and canyoneering operators.
+Online Booking
+Package Browsing
+Booking Notifications
+Booking Management
+
+===== PAGE 7 =====
+College of Computer Studies
+OBJECTIVES OF THE STUDY
+The main objective of this study is to analyze, design, and develop JoePro, a web-
+based booking system that streamlines the booking process for tourists and
+canyoneering operators. It also aims to evaluate the proposed system's acceptability
+among its intended users.
+Specifically, the study aims to:
+Identify the current booking challenges.
+Analyze the existing booking process.
+Design and develop the proposed system.
+Evaluate the acceptability of the proposed system.
+
+===== PAGE 8 =====
+College of Computer Studies
+SCOPE OF THE STUDY
+This study focuses on the development of JoePro, a web-based booking system for
+canyoneering services in Badian, Cebu. The proposed system allows tourists to book
+online, while operators can manage bookings and transactions in one platform.
+The System Allows:
+User registration
+Package viewing
+Online booking
+Booking management
+Transaction management
+
+===== PAGE 9 =====
+College of Computer Studies
+LIMITATIONS OF THE STUDY
+Limited to canyoneering services in Badian, Cebu
+Requires a stable internet connection to function
+Does not include real-time availability updates
+Does not include automated scheduling
+
+===== PAGE 10 =====
+College of Computer Studies
+SIGNIFICANCE OF THE STUDY
+This study is expected to benefit the following:
+Tourists - a more convenient way to browse and book packages
+Canyoneering Operators - easier management of bookings and schedules
+Future Researchers - reference for future tourism booking systems
+
+===== PAGE 11 =====
+College of Computer Studies
+CHAPTER 2: REVIEW OF RELATED
+LITERATURE AND STUDIES
+
+===== PAGE 12 =====
+College of Computer Studies
+RELATED LITERATURE
+Online Reservation Systems in E-Business: Analyzing Decision Making in E-Tourism
+(Halkiopoulos et al., 2020)
+Village Stay Reservation and Management System for Tourism Industry in
+Malaysia (MatTaib et al., 2020)
+Online Hotel Reservation and Management System For the College of
+International Tourism and Hospitality Management (Delizo and Esguerra, 2013)
+
+===== PAGE 13 =====
+College of Computer Studies
+RELATED LITERATURE
+A Structural Equation Model on E-Booking Intentions among Guests of Hotels in
+Region XII, Philippines (Mallare and Guhao, 2020)
+Sustainability of the Social, Financial, Environmental, and Infrastructural Capital in
+the Tourists’ Destination Sites in Southwestern Cebu, Philippines (Pulgo et al., 2025)
+Kawasan Falls Canyoneering: Complete Guide (Lewis, T. 2025)
+Kawasan Falls Canyoneering Guide 2026 (Hale Manna Coastal Gardens)
+
+===== PAGE 14 =====
+College of Computer Studies
+RELATED STUDIES
+The researchers examined existing tourism platforms including:
+iTourCebu
+GetYourGuide
+Highland Adventure Tours
+Island Trek Tours
+
+===== PAGE 15 =====
+College of Computer Studies
+COMPARATIVE MATRIX
+
+===== PAGE 16 =====
+College of Computer Studies
+CHAPTER 3: DESIGN AND
+METHODOLOGY
+
+===== PAGE 17 =====
+College of Computer Studies
+RESEARCH DESIGN
+This study uses a Descriptive-Developmental Research Design.
+RESEARCH METHOD
+1. Descriptive Phase 2. Development Phase 3. Evaluation Phase
+Survey Questionnaire Agile Methodology Usability Testing
+
+===== PAGE 18 =====
+College of Computer Studies
+FLOW OF THE STUDY
+INPUT PROCESS OUTPUT
+Rationale of the Study Data Gathering
+Objectives of the Study Agile Methodology JoePro: A Booking System
+Related Literatures Web Development in Canyoneering
+Related Studies Usability Testing
+
+===== PAGE 19 =====
+College of Computer Studies
+SOFTWARE ENGINEERING METHODOLOGY
+
+===== PAGE 20 =====
+College of Computer Studies
+PLANNING/ CONCEPTION-
+INITIATION PHASE
+
+===== PAGE 21 =====
+College of Computer Studies
+BUSINESS MODEL CANVAS
+
+===== PAGE 22 =====
+College of Computer Studies
+PROGRAM WORKFLOW
+TOURISTS:
+
+===== PAGE 23 =====
+College of Computer Studies
+PROGRAM WORKFLOW
+OPERATOR:
+
+===== PAGE 24 =====
+College of Computer Studies
+VALIDATION BOARD (STAGE 1)
+
+===== PAGE 25 =====
+College of Computer Studies
+VALIDATION BOARD (STAGE 1)
+
+===== PAGE 26 =====
+College of Computer Studies
+VALIDATION BOARD (STAGE 1)
+
+===== PAGE 27 =====
+College of Computer Studies
+VALIDATION BOARD (STAGE 2)
+
+===== PAGE 28 =====
+College of Computer Studies
+VALIDATION BOARD (STAGE 2)
+
+===== PAGE 29 =====
+College of Computer Studies
+VALIDATION BOARD (STAGE 2)
+
+===== PAGE 30 =====
+College of Computer Studies
+BUSINESS ROADMAP
+
+===== PAGE 31 =====
+College of Computer Studies
+FUNCTIONAL DECOMPOSITION DIAGRAM
+
+===== PAGE 32 =====
+College of Computer Studies
+GANTT CHART
+
+===== PAGE 33 =====
+College of Computer Studies
+GANTT CHART
+
+===== PAGE 34 =====
+College of Computer Studies
+GANTT CHART
+
+===== PAGE 35 =====
+College of Computer Studies
+ANALYSIS AND DESIGN
+
+===== PAGE 36 =====
+College of Computer Studies
+STORYBOARD (LANDING PAGE)
+
+===== PAGE 37 =====
+College of Computer Studies
+STORYBOARD (LANDING PAGE)
+
+===== PAGE 38 =====
+College of Computer Studies
+STORYBOARD (LOGIN/REGISTER)
+
+===== PAGE 39 =====
+College of Computer Studies
+STORYBOARD (PACKAGES)
+
+===== PAGE 40 =====
+College of Computer Studies
+STORYBOARD (BOOKING HISTORY)
+
+===== PAGE 41 =====
+College of Computer Studies
+STORYBOARD (BOOKING HISTORY)
+
+===== PAGE 42 =====
+College of Computer Studies
+STORYBOARD (REVIEWS & FEEDBACK)
+
+===== PAGE 43 =====
+College of Computer Studies
+STORYBOARD (REVIEWS & FEEDBACK)
+
+===== PAGE 44 =====
+College of Computer Studies
+STORYBOARD (TOURISTS PROFILE)
+
+===== PAGE 45 =====
+College of Computer Studies
+STORYBOARD (TOURISTS PROFILE)
+
+===== PAGE 46 =====
+College of Computer Studies
+STORYBOARD (SELECT SCHEDULE)
+
+===== PAGE 47 =====
+College of Computer Studies
+STORYBOARD (BOOKING FORM)
+
+===== PAGE 48 =====
+College of Computer Studies
+STORYBOARD (PAYMENT PAGE)
+
+===== PAGE 49 =====
+College of Computer Studies
+STORYBOARD (OPERATOR DASHBOARD)
+
+===== PAGE 50 =====
+College of Computer Studies
+STORYBOARD (OPERATOR DASHBOARD)
+
+===== PAGE 51 =====
+College of Computer Studies
+STORYBOARD (OPERATOR DASHBOARD)
+
+===== PAGE 52 =====
+College of Computer Studies
+STORYBOARD (MANAGE AVAILABILITY)
+
+===== PAGE 53 =====
+College of Computer Studies
+STORYBOARD (TRANSACTION REPORTS)
+
+===== PAGE 54 =====
+College of Computer Studies
+STORYBOARD (TRANSACTION REPORTS)
+
+===== PAGE 55 =====
+College of Computer Studies
+STORYBOARD (REVIEW MANAGEMENT)
+
+===== PAGE 56 =====
+College of Computer Studies
+STORYBOARD (REVIEW MANAGEMENT)
+
+===== PAGE 57 =====
+College of Computer Studies
+STORYBOARD (BOOKING HISTORY)
+
+===== PAGE 58 =====
+College of Computer Studies
+STORYBOARD (BOOKING HISTORY)
+
+===== PAGE 59 =====
+College of Computer Studies
+STORYBOARD (NOTIFICATIONS)
+
+===== PAGE 60 =====
+College of Computer Studies
+STORYBOARD (MANAGE BOOKINGS)
+
+===== PAGE 61 =====
+College of Computer Studies
+STORYBOARD (MANAGE BOOKINGS)
+
+===== PAGE 62 =====
+College of Computer Studies
+STORYBOARD (MANAGE PROFILE)
+
+===== PAGE 63 =====
+College of Computer Studies
+STORYBOARD (MANAGE PROFILE)
+
+===== PAGE 64 =====
+College of Computer Studies
+DATABASE DESIGN
+
+===== PAGE 65 =====
+College of Computer Studies
+ENTITY-RELATIONSHIP DIAGRAM
+
+===== PAGE 66 =====
+College of Computer Studies
+NETWORK DESIGN
+
+===== PAGE 67 =====
+College of Computer Studies
+DEVELOPMENT/ CONSTRUCTION
+/BUILD PHASE
+
+===== PAGE 68 =====
+College of Computer Studies
+PROGRAM SPECIFICATION
+LIST OF MODULES
+
+===== PAGE 69 =====
+College of Computer Studies
+PROGRAM SPECIFICATION
+LIST OF MODULES
+
+===== PAGE 70 =====
+College of Computer Studies
+
+===== PAGE 71 =====
+College of Computer Studies
+
+===== PAGE 72 =====
+College of Computer Studies
+
+===== PAGE 73 =====
+College of Computer Studies
+CHAPTER IV
+PRESENTATION, ANALYSIS AND
+INTERPRETATION OF DATA
+
+===== PAGE 74 =====
+College of Computer Studies
+DEMOGRAPHIC INFORMATION
+
+===== PAGE 75 =====
+College of Computer Studies
+AGE ANALYSIS
+The majority of respondents were 18–
+24 years old (16).
+This was followed by 25–34 years old
+(9) and 35–44 years old (5).
+No respondents were 45 years old
+and above.
+
+===== PAGE 76 =====
+College of Computer Studies
+BOOKING METHOD
+Walk-in was the most common booking
+method (19 respondents).
+Phone calls followed (6 respondents).
+Facebook Messenger (3) and text
+messaging (1) were the least used
+
+===== PAGE 77 =====
+College of Computer Studies
+CURRENT CHALLENGES
+Manual payment confirmation was the
+most common challenge (29.1%).
+Miscommunication followed (23.6%).
+Other issues included difficulty checking
+schedules (14.5%) and slow operator
+response (10.9%).
+
+===== PAGE 78 =====
+College of Computer Studies
+BOOKING PROBLEMS FREQUENCY
+Most respondents often experience
+problems during the booking process.
+Some respondents rarely or sometimes
+encounter issues.
+No respondents selected always or
+never.
+
+===== PAGE 79 =====
+College of Computer Studies
+PREFERRED BOOKING METHOD
+Most respondents preferred website
+booking (65.9%).
+Walk-in (26.8%) was the second most
+preferred method.
+Phone call (7.3%) was the least preferred.
+
+===== PAGE 80 =====
+College of Computer Studies
+BOOKING CONFIRMATION TIME
+Most respondents received confirmation
+in less than 30 minutes (23).
+5 respondents waited 30 minutes to 1
+hour.
+Only 1 respondent waited 1–3 hours.
+No respondents waited more than 1 day.
+
+===== PAGE 81 =====
+College of Computer Studies
+BOOKING SATISFACTION
+Most respondents rated the current
+booking process as Neutral.
+Many respondents were Satisfied.
+Only a few were Very Satisfied or
+Dissatisfied.
+No respondents selected Very
+Dissatisfied.
+
+===== PAGE 82 =====
+College of Computer Studies
+BOOKING TIME ISSUES
+Most respondents said checking
+schedule availability (17) takes the most
+time.
+Booking confirmation (6) was the
+second most time-consuming.
+Payment confirmation (5) and
+communication with operators (5)
+followed.
+Package details (3) took the least time.
+
+===== PAGE 83 =====
+College of Computer Studies
+PREFERRED SYSTEM FEATURES
+Most respondents preferred online
+payment, automated booking,
+SMS/email notifications, and an admin
+dashboard.
+Other features, such as online account
+access, package browsing, and booking
+history, were also highly preferred.
+Real-time schedules and customer
+reviews received positive responses.
+
+===== PAGE 84 =====
+College of Computer Studies
+PREFERRED PAYMENT METHOD
+GCash/E-wallet (51.0%) was the most
+preferred payment method.
+Bank transfer (36.7%) was the second
+most preferred.
+Cash (12.2%) was the least preferred.
+
+===== PAGE 85 =====
+College of Computer Studies
+PREFERRED UPDATES METHOD
+Most respondents preferred in-
+app/system notifications (23).
+Email (16) was the second most
+preferred method.
+No respondents preferred SMS or social
+media messages.
+
+===== PAGE 86 =====
+College of Computer Studies
+FEATURE IMPORTANCE
+Online booking, online payment, and
+booking confirmation received the
+highest importance ratings.
+Booking tracking, booking history, and
+customer reviews were also rated as
+important.
+
+===== PAGE 87 =====
+College of Computer Studies
+SYSTEM FUNCTIONALITY
+Most respondents strongly agreed that
+the system performs its functions
+effectively.
+The system was rated as accurate,
+organized, and provides complete
+booking information.
+Respondents also agreed that the
+system helps reduce booking errors.
+
+===== PAGE 88 =====
+College of Computer Studies
+SYSTEM RELIABILITY
+Most respondents strongly agreed that
+the system is reliable.
+Booking records and information were
+considered accurate and dependable.
+Respondents also agreed that the
+system sends correct notifications.
+
+===== PAGE 89 =====
+College of Computer Studies
+OVERALL USER EXPERIENCE
+Most respondents agreed that the
+system makes booking more convenient.
+They also agreed that the system
+improves communication between
+tourists and operators.
+Many respondents said they would
+recommend the system and were
+satisfied with their overall experience.
+
+===== PAGE 90 =====
+College of Computer Studies
+THANK YOU
